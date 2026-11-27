@@ -5,9 +5,100 @@
     <link rel="icon" type="image/svg+xml" href="https://cdn-icons-png.flaticon.com/128/9196/9196073.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>portfolio</title>
+    <style>
+    .fire-particle {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation: fire 0.7s ease-out forwards;
+    will-change: transform, opacity;
+  }
+
+  @keyframes fire {
+    0% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    100% {
+      opacity: 0;
+      transform:
+        translate(
+          calc(-50% + var(--move-x)),
+          calc(-50% - var(--move-y))
+        )
+        scale(0);
+    }
+  }
+
+  @media (pointer: coarse) {
+    body {
+      cursor: auto;
+    }
+  }
+  </style>
   </head>
   <body>
-    <div id="root"></div>
+     <div id="root"></div>
+    <script>
+
+const colors = [
+    "#ff3300",
+    "#ff6600",
+    "#ff9900",
+    "#ffcc00",
+    "#ffffff"
+  ];
+
+  let lastTime = 0;
+
+  document.addEventListener("mousemove", (e) => {
+    const now = performance.now();
+
+    // Control particle generation
+    if (now - lastTime < 20) return;
+    lastTime = now;
+
+    createFire(e.clientX, e.clientY);
+  });
+
+  function createFire(x, y) {
+    const particle = document.createElement("div");
+
+    particle.className = "fire-particle";
+
+    const size = Math.random() * 12 + 5;
+    const color = colors[
+      Math.floor(Math.random() * colors.length)
+    ];
+
+    const moveX = (Math.random() - 0.5) * 65;
+    const moveY = Math.random() * 75 + 20;
+
+    particle.style.left = x + "px";
+    particle.style.top = y + "px";
+
+    particle.style.width = size + "px";
+    particle.style.height = size + "px";
+
+    particle.style.background = color;
+
+    particle.style.boxShadow =
+      `0 0 ${size * 2}px ${color},
+       0 0 ${size * 3}px #ff4500`;
+
+    particle.style.setProperty("--move-x", moveX + "px");
+    particle.style.setProperty("--move-y", moveY + "px");
+
+    document.body.appendChild(particle);
+
+    particle.addEventListener("animationend", () => {
+      particle.remove();
+    });
+  }
+    </script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
