@@ -222,14 +222,15 @@ function App() {
   };
 
  //gallery
-  const galleryImages = [
-    { id: 1, src: "https://wallpapercave.com/wp/wp7250087.jpg", title: "Efficient Coder", desc: "Deep focus while solving complex problems"},
-    { id: 2, src: "/images/1.png", title: "Project Work", desc: "Working on a full-stack application" },
-    { id: 3, src: "/images/2.png", title: "Consistency", desc: "My Efforts On HackerRank Platform" },
-    { id: 4, src: "/images/3.png", title: "LeetCoder", desc: "Coding Practice On LeetCode" },
-    { id: 5, src: "/images/4.png", title: "Code Review", desc: "Reviewing and optimizing code quality" },
-    { id: 6, src: "/images/5.png", title: "Goals", desc: "Presenting My Life" }
-  ];
+  const galleryImages = [  
+    { id: 1, src: "https://wallpapercave.com/wp/wp7250087.jpg", title: "Efficient Coder", desc: "Demonstrating strong problem-solving and analytical skills" },
+    { id: 2, src: "/images/1.png", title: "Project Work", desc: "Developing and implementing full-stack application solutions" },
+    { id: 3, src: "/images/2.png", title: "Consistency", desc: "Maintaining consistent coding practice through HackerRank" },
+    { id: 4, src: "/images/3.png", title: "LeetCoder", desc: "Enhancing algorithmic and data structure skills through LeetCode" },
+    { id: 5, src: "/images/4.png", title: "Code Review", desc: "Analyzing code quality and implementing performance optimizations" },
+    { id: 6, src: "/images/5.png", title: "Goals", desc: "Showcasing my professional journey, aspirations, and achievements" }
+    ];
+
 
   //certificates
   const certificates = [
