@@ -223,7 +223,7 @@ function App() {
 
  //gallery
   const galleryImages = [  
-    { id: 1, src: "https://wallpapercave.com/wp/wp7250087.jpg", title: "Efficient Coder", desc: "Demonstrating strong problem-solving and analytical skills" },
+    { id: 1, src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzz7NjYwo7R40HAP2A0AOzDneOtAWx2M3D59eAJZUP0VyS4U02Rh8KA2I&s=10", title: "Full-Stack Development", desc: "Beyond writing code, development is about solving problems, thinking logically, building innovative solutions, and continuously evolving with technology." },
     { id: 2, src: "/images/1.png", title: "Project Work", desc: "Developing and implementing full-stack application solutions" },
     { id: 3, src: "/images/2.png", title: "Consistency", desc: "Maintaining consistent coding practice through HackerRank" },
     { id: 4, src: "/images/3.png", title: "LeetCoder", desc: "Enhancing algorithmic and data structure skills through LeetCode" },
