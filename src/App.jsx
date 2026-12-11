@@ -442,7 +442,7 @@ return(
                   <span className='text-slide'>Full-Stack Developer</span>
                   <span className="text-slide">MERN-Stack Developer</span>
                   <span className="text-slide">Software Developer</span>
-                  <span className="text-slide">Java Developer</span>
+                  {/* <span className="text-slide">Java Developer</span> */}
                 </div>
               </div>
               
